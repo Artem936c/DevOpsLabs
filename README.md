@@ -1,2 +1,2 @@
 # DevOpsLabs
-FIT-2024 HM
+Bolshakov A.S. FIT-2024 HM
